@@ -123,7 +123,7 @@ version, locale, etc.) from the user agent string.  It is always safe
 to use an empty JSON object as an environment object because an undefined
 key means "don't know."
 
-==<a name=Validating></a>Validating==
+==Validating==
 We can check that the assumptions inherent in a user-agent JSON file hold in a container, and in the presence of the cajita supporting code by doing the following:
 
   # Load the container and/or cajita supporting code

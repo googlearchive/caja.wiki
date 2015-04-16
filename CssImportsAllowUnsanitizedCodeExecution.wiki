@@ -1,4 +1,4 @@
-#summary @import(<url>) can allow execution of script in unsanitized CSS
+#summary @import(&lt;url>) can allow execution of script in unsanitized CSS
 #labels Attack-Vector
 
 Reported by Michal Zalewski

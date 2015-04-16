@@ -11,7 +11,7 @@ Expose the global scope.
 Function.call and Function.apply methods invoke the function with a specific value of this, and apply allows an array-like object to be substituted for the argument list.
 
 They are described in EcmaScript 262 section 15.3.4.{3,4}:
-    15.3.4.3 Function.prototype.apply (thisArg, argArray)
+    \15.3.4.3 Function.prototype.apply (thisArg, argArray)
     The apply method takes two arguments, thisArg and argArray, and
     performs a function call using the [[Call]] property of the object.
     If the object does not have a [[Call]] property, a TypeError exception
