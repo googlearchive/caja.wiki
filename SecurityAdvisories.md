@@ -1,4 +1,4 @@
-(legacy summary: All our security advisories (latest first).)
+  * 28 Jan 2016 [SecurityAdvisory20160128](SecurityAdvisory20160128) Complete breach, with guest HTML only.
   * 13 Mar 2015 [SecurityAdvisory20150313](SecurityAdvisory20150313) Code execution, capability leak, endangered integrity.
   * 22 Sep 2014 [SecurityAdvisory20140922](SecurityAdvisory20140922) Rosetta Flash.
   * 21 Nov 2013 [SecurityAdvisory20131121](SecurityAdvisory20131121) Possible code execution.
