@@ -1,3 +1,4 @@
+  * 1 June 2016 [SecurityAdvisory20160601](SecurityAdvisory20160601) Issues with `google.load` taming, variable severity.
   * 21 April 2016 [SecurityAdvisory20160421](SecurityAdvisory20160421) Complete breach.
   * 28 Jan 2016 [SecurityAdvisory20160128](SecurityAdvisory20160128) Complete breach, with guest HTML only.
   * 13 Mar 2015 [SecurityAdvisory20150313](SecurityAdvisory20150313) Code execution, capability leak, endangered integrity.
