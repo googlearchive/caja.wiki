@@ -47,7 +47,7 @@ as the core ES3 libraries and the browser's DOM API. This code is not
 subject to examination or translation. For all other innocent code, we
 do assume that it has been translated through our
 InnocentCodeRewriter. _**Note: As of this writing, all deployments of
-Caja violate this assumption. Once we fix [issue 1019](https://github.com/google/caja/1019), we must repair
+Caja violate this assumption. Once we fix [issue 1019](https://github.com/google/caja/issues/1019), we must repair
 this unsafe situation.**-_
 
 ## Security Properties to be maintained by taming
