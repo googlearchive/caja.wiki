@@ -1,4 +1,4 @@
-  * 21 April 2016 [SecurityAdvisory20171114](SecurityAdvisory20171114) Complete breach.
+  * 14 Nov 2017 [SecurityAdvisory20171114](SecurityAdvisory20171114) Complete breach.
   * 1 June 2016 [SecurityAdvisory20160601](SecurityAdvisory20160601) Issues with `google.load` taming, variable severity.
   * 21 April 2016 [SecurityAdvisory20160421](SecurityAdvisory20160421) Complete breach.
   * 28 Jan 2016 [SecurityAdvisory20160128](SecurityAdvisory20160128) Complete breach, with guest HTML only.
