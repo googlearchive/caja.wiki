@@ -1,3 +1,4 @@
+  * 6 Jun 2019 [SecurityAdvisory20190606](SecurityAdvisory20190606) Complete breach, with guest HTML only.
   * 2 Apr 2018 [SecurityAdvisory20180402](SecurityAdvisory20180402) Complete breach, only if Flash enabled.
   * 14 Nov 2017 [SecurityAdvisory20171114](SecurityAdvisory20171114) Complete breach.
   * 1 June 2016 [SecurityAdvisory20160601](SecurityAdvisory20160601) Issues with `google.load` taming, variable severity.
